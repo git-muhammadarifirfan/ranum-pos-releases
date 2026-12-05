@@ -11,6 +11,8 @@ Aplikasi kasir untuk tablet Android: penjualan, shift, kas, dan stok toko dalam 
 
 ### [⬇ Unduh versi terbaru](https://github.com/git-muhammadarifirfan/ranum-pos-releases/releases/latest)
 
+Unduhan alternatif: [tokorapi.com/unduh/kasir](https://tokorapi.com/unduh/kasir)
+
 </div>
 
 ---
