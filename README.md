@@ -40,7 +40,55 @@ Aplikasi kasir untuk tablet Android: penjualan, shift, kas, dan stok toko dalam 
 
 ## Riwayat versi
 
-Daftar lengkap ada di halaman **[Releases](https://github.com/git-muhammadarifirfan/ranum-pos-releases/releases)**. Setiap rilis mencantumkan kode SHA-256 untuk memastikan file yang diunduh asli dan utuh.
+File yang bisa diunduh ada di halaman **[Releases](https://github.com/git-muhammadarifirfan/ranum-pos-releases/releases)**. Setiap rilis mencantumkan kode SHA-256 untuk memastikan file yang diunduh asli dan utuh.
+
+### 1.2.6 — 6 Desember 2026
+- Terhubung ke server utama yang baru
+- Tidak ada perubahan fitur; pasang langsung di atas versi lama
+
+### 1.2.5 — 4 Desember 2026
+- Pemberitahuan stok menipis di layar kasir
+- Struk tercetak persis seperti pratinjau
+- Tutup shift langsung dari bagian atas layar
+- Pengingat menghitung modal awal saat membuka shift
+- Kasir menandai apakah modal awal sudah ikut dihitung
+- Shift wajib ditutup sebelum keluar atau berganti kasir
+- Jumlah kas disembunyikan sampai penghitungan selesai
+- Ikon dan logo RANUM baru
+
+### 1.2.4 — 3 Desember 2026
+- Koneksi ke server lebih andal sejak aplikasi pertama kali dibuka
+
+### 1.2.3 — 3 Desember 2026
+- Pemberitahuan yang jelas jika cabang belum memiliki laci kas
+
+### 1.2.2 — 2 Desember 2026
+- Ukuran teks dan tata letak tetap rapi di tablet berlayar lebih kecil
+
+### 1.2.1 — 1 Desember 2026
+- Modal awal shift terisi otomatis dari saldo laci kas
+
+### 1.2.0 — 1 Desember 2026
+- Pilih laci kas saat membuka shift
+- Lanjutkan shift yang sama dari tablet lain
+- Logo toko tercetak di struk, dengan tata letak struk yang lebih ringkas
+- Tetap masuk hingga 7 jam walaupun aplikasi ditutup
+- Saring produk berdasarkan grade di layar kasir
+- Satu layar masuk; tablet terdaftar otomatis
+
+### 1.1.0 — 24 November 2026
+- Masuk dengan akun kasir dan aktivasi tablet dari RANUM Console
+- Cetak struk ke printer thermal lewat Bluetooth atau USB
+- Tampilan baru: menu samping yang bisa diciutkan, foto produk, navigasi sekali ketuk
+- Layar riwayat transaksi, kas, sinkron, dan tutup shift ditata ulang
+- Dialog pembayaran lebih rapi dan mudah dibaca
+
+### 1.0.0 — 24 November 2026
+- Versi pertama: penjualan dan pembayaran di layar kasir
+- Buka dan tutup shift
+- Data penjualan terkirim otomatis ke RANUM Console
+
+Versi lama hanya dicatat di sini. Untuk memasang, selalu gunakan versi terbaru.
 
 ## Bantuan
 
