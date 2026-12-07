@@ -49,6 +49,7 @@ File yang bisa diunduh ada di halaman **[Releases](https://github.com/git-muhamm
 - Saat offline, tablet mencoba tersambung lagi setiap 5 detik
 - Begitu tersambung, transaksi offline langsung terkirim dan pengaturan, harga, serta stok langsung diperbarui
 - Tombol Kirim ulang untuk transaksi yang sebelumnya gagal tersimpan
+- Cetak ulang struk dari Riwayat tetap bisa saat tablet offline
 
 ### 1.2.6 — 6 Desember 2026
 - Terhubung ke server utama yang baru
