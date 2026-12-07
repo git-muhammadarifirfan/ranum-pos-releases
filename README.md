@@ -48,6 +48,7 @@ File yang bisa diunduh ada di halaman **[Releases](https://github.com/git-muhamm
 - Koneksi lebih stabil: gangguan sesaat tidak lagi membuat tablet langsung offline
 - Saat offline, tablet mencoba tersambung lagi setiap 5 detik
 - Begitu tersambung, transaksi offline langsung terkirim dan pengaturan, harga, serta stok langsung diperbarui
+- Transaksi yang sebelumnya gagal tersimpan otomatis dikirim ulang setelah update
 - Tombol Kirim ulang untuk transaksi yang sebelumnya gagal tersimpan
 - Cetak ulang struk dari Riwayat tetap bisa saat tablet offline
 
