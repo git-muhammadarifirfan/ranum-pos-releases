@@ -44,6 +44,12 @@ Unduhan alternatif: [tokorapi.com/unduh/kasir](https://tokorapi.com/unduh/kasir)
 
 File yang bisa diunduh ada di halaman **[Releases](https://github.com/git-muhammadarifirfan/ranum-pos-releases/releases)**. Setiap rilis mencantumkan kode SHA-256 untuk memastikan file yang diunduh asli dan utuh.
 
+### 1.2.7 — 7 Desember 2026
+- Koneksi lebih stabil: gangguan sesaat tidak lagi membuat tablet langsung offline
+- Saat offline, tablet mencoba tersambung lagi setiap 5 detik
+- Begitu tersambung, transaksi offline langsung terkirim dan pengaturan, harga, serta stok langsung diperbarui
+- Tombol Kirim ulang untuk transaksi yang sebelumnya gagal tersimpan
+
 ### 1.2.6 — 6 Desember 2026
 - Terhubung ke server utama yang baru
 - Tidak ada perubahan fitur; pasang langsung di atas versi lama
